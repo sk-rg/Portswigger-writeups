@@ -8,13 +8,13 @@ Each write-up covers the vulnerability, the goal, the exact steps and payloads u
 
 ## Progress
 
-| Topic | Labs completed | Status |
-|---|---|---|
-| SQL Injection | 2 documented (more solved, write-ups in progress) | 🟡 In progress |
-| XSS | — | ⬜ Planned |
-| CSRF | — | ⬜ Planned |
-| Authentication | — | ⬜ Planned |
-| Access Control | — | ⬜ Planned |
+| Topic | Labs completed |
+|---|---|
+| SQL Injection | 2 documented | 
+| XSS | — |
+| CSRF | — | 
+| Authentication | — | 
+| Access Control | — | 
 
 ## SQL Injection
 
